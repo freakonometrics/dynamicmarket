@@ -1,0 +1,5 @@
+id,type,periods_violated,first,maximum,mean_conditional,cumulative
+lagged_seed123.rds,cumulative,78,3,0.0133771,8.80242e-05,0.0937458
+lagged_seed456.rds,cumulative,81,3,0.0161729,1.62161e-04,0.1561608
+lagged_seed123.rds,period,11,1,0.0379070,6.43220e-03,1.8653377
+lagged_seed456.rds,period,10,1,0.0401679,7.34362e-03,2.0121527

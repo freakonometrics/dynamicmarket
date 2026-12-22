@@ -1,0 +1,5 @@
+"id_base","id_relaxed","max_quote_diff","max_share_diff_pp","max_book_price_diff","different_projection_dates","delta_C_high","delta_C_all","delta_gap_C","delta_profit_C"
+"s123_commune_proposed_l35_n70_b6","s123_commune_proposed_l35_n70_b8",0,0,0,0,0,0,0,0
+"s456_commune_proposed_l35_n70_b6","s456_commune_proposed_l35_n70_b8",0,0,0,0,0,0,0,0
+"s123_unconstrained_proposed_l35_n70_b6","s123_unconstrained_proposed_l35_n70_b8",0,0,0,0,0,0,0,0
+"s456_unconstrained_proposed_l35_n70_b6","s456_unconstrained_proposed_l35_n70_b8",0,0,0,0,0,0,0,0

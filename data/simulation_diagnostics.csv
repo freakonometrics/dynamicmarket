@@ -1,0 +1,13 @@
+"id","seed","scenario","anchor","lambda","T","first_projection","n_projections","min_slack","price_residual_last","share_residual_last","hit_price_bound"
+"seed123_commune_lambda35_proposed_best",123,"commune","proposed",0.35,100,32,35,-9.91585935583572e-09,9.98764626558568e-08,0.000218231545577985,0
+"seed123_commune_lambda35_previous_best",123,"commune","previous",0.35,100,32,35,-8.4463451233141e-09,3.9492938341823e-07,4.57630922046093e-08,0
+"seed456_commune_lambda35_proposed_best",456,"commune","proposed",0.35,100,32,32,-9.99196006490344e-09,0.00968868532195155,0.000696834196213358,0
+"seed456_commune_lambda35_previous_best",456,"commune","previous",0.35,100,32,35,-9.22808471304215e-09,3.85665078539432e-07,5.72664371478737e-08,0
+"seed123_unconstrained_lambda35_proposed_best",123,"unconstrained","proposed",0.35,100,NA,0,NA,1.5001822006866e-10,1.11393411161842e-09,0
+"seed123_national_lambda35_proposed_best",123,"national","proposed",0.35,100,NA,0,0.000114889465908263,3.68222892177528e-08,4.01580879660912e-09,0
+"seed123_risk_class_lambda35_proposed_best",123,"risk_class","proposed",0.35,100,34,30,-9.98038332533646e-09,0.0029403481397221,0.000142949545235749,0
+"seed456_unconstrained_lambda35_proposed_best",456,"unconstrained","proposed",0.35,100,NA,0,NA,5.42894076360767e-08,8.79702943823446e-09,0
+"seed456_national_lambda35_proposed_best",456,"national","proposed",0.35,100,NA,0,0.000300591421935004,1.44492569020827e-08,1.98945504514825e-09,0
+"seed456_risk_class_lambda35_proposed_best",456,"risk_class","proposed",0.35,100,33,32,-9.95847654339244e-09,0.00482273171403591,0.000277698061087017,0
+"seed123_commune_lambda20_proposed_best",123,"commune","proposed",0.2,100,30,40,-9.94297796874655e-09,0.00598894367354985,0.00040561674313766,0
+"seed123_commune_lambda70_proposed_best",123,"commune","proposed",0.7,100,39,33,-9.99872845630634e-09,0.00686807835205938,0.000766537638001663,0
