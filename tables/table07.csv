@@ -1,0 +1,11 @@
+"Seed","Regime","One_period","Cumulative"
+123,"National / proposed",0,0
+123,"Commune / proposed",21,69
+123,"Commune / previous",0,69
+123,"Risk class / proposed",14,67
+456,"National / proposed",0,0
+456,"Commune / proposed",20,69
+456,"Commune / previous",0,69
+456,"Risk class / proposed",15,68
+123,"Commune 0.20",23,71
+123,"Commune 0.70",26,62

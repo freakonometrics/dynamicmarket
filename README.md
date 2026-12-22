@@ -3,22 +3,31 @@
 
 ## Reproducibility notebook
 
-This notebook follows the manuscript from the quote exercise in Section 3 to Appendix B.9.
+This notebook follows the manuscript from the quote exercise in Section 3 to Appendix B.9. Each numbered table is also saved as a CSV. Each figure has a PNG and the data used to draw it.
 
 ### Running the notebook
 
-Install R and Quarto. Install the R packages once with `install.packages(c("knitr", "rmarkdown", "xfun"))`. From this directory, run `quarto render granularity.qmd`. The default rebuild uses the archived outputs and needs no optimizer or network access. The plots use R graphics. The optional optimization requires `nloptr` with support for `deprecatedBehavior = FALSE` (tested with 2.2.1).
+Install R and Quarto. Install the R packages once with `install.packages(c("knitr", "rmarkdown", "xfun"))`. From this directory, run `quarto render replication.qmd`. The default rebuild uses the archived outputs and needs no optimizer or network access. The plots use R graphics. The optional optimization requires `nloptr` with support for `deprecatedBehavior = FALSE` (tested with 2.2.1).
 
-This single file contains the R functions and the reference CSVs. Render it in an empty folder. Set `CLIMATE_MODE=full` to regenerate the simulations and the audits. A full run can take many hours. Fresh results go under `fresh/`. Set `CLIMATE_WORKERS` to a positive integer for parallel runs on Unix or macOS, and `CLIMATE_CACHE` to reuse completed trajectories.
+``` bash
+Rscript run.R
+Rscript run.R smoke
+Rscript run.R full
+```
+
+`smoke` runs five one-update cases. `full` starts from the two synthetic markets, writes a checkpoint after each completed trajectory and also runs the projection and replay audits. A full run can take many hours. Restart with the same settings to reuse completed trajectories. To rebuild this document directly from the new runs, set `CLIMATE_MODE=full` before rendering. Fresh outputs go under `fresh/`. The reference CSVs remain unchanged. Set `CLIMATE_WORKERS` to a positive integer for parallel runs on Unix or macOS, and `CLIMATE_CACHE` to select a different checkpoint directory.
 
 The section numbers follow the paper. Tables 1–2 give the inputs. Figures 1–4 and Tables 3–6 describe quotes and books. Figures 5–7 compare the two anchors. Tables 7–13 document numerical checks, sensitivity and simultaneous implementation.
+
+See [the input inventory](data/README.md) for units and provenance. Both [the simulation functions](functions.R) and [the R driver](run.R) are available separately. Run `Rscript tools/check.R` from the repository root to check the reference files, the tables and the figure links. After a full run the same command also compares the printed cells and plotted series with their archived counterparts.
 
 ## Setup
 
 ``` r
 options(stringsAsFactors=FALSE, digits=7, OutDec=".")
 RNGkind("Mersenne-Twister","Inversion","Rejection")
-# The functions and CSVs are embedded in this file.
+source("functions.R", local=TRUE)
+data_dir <- "data"
 mode <- match.arg(Sys.getenv("CLIMATE_MODE","archive"),c("archive","full"))
 fresh <- mode=="full"
 workers <- as.integer(Sys.getenv("CLIMATE_WORKERS","1"))
@@ -1110,7 +1119,7 @@ The seven PNGs above are generated in R. To also rebuild the journal artwork wit
 ``` r
 if(Sys.getenv("CLIMATE_PAPER_PNG")=="1"){
   python <- Sys.getenv("CLIMATE_PYTHON","python3")
-  program <- file.path(data_dir,"figures.py")
+  program <- file.path("tools","figures.py")
   panel_file <- if(fresh)file.path(diag_dir,"main_panel.csv") else
     file.path(data_dir,"DIAGNOSTICS_FIGURES_T100.csv")
   destination <- out("paper-figures")
@@ -1136,7 +1145,7 @@ writeLines(capture.output(sessionInfo()),file.path(diag_dir,"session.txt"))
 print(R.version.string)
 ```
 
-    [1] "R version 4.6.2 (2026-10-29)"
+    [1] "R version 4.5.0 (2025-04-11)"
 
 ``` r
 if(fresh)print(packageVersion("nloptr"))
