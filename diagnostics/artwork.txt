@@ -1,0 +1,29 @@
+share 1.1102230246251565e-15
+composition 1.5543122344752192e-15
+ seed      scenario  lambda   anchor  share_high_pct      gap    profit_C  centered_C_high
+  123       commune    0.20 proposed        7.274090 2.684593 4661.764839      -184.805768
+  123       commune    0.20 previous       20.351098 1.129765 5921.065742     -1072.887984
+  123       commune    0.35 proposed        7.328554 2.684778 4712.276343      -186.095362
+  123       commune    0.35 previous       20.970923 1.071432 5875.770800     -1124.385821
+  123       commune    0.70 proposed        7.338862 2.684670 4721.917214      -186.359357
+  123       commune    0.70 previous       21.542627 1.018567 5837.349136     -1171.853569
+  456       commune    0.20 proposed        8.722831 2.519242 4359.978971      -368.867852
+  456       commune    0.20 previous       22.339923 0.999288 5759.302615     -1341.170921
+  456       commune    0.35 proposed        8.757284 2.516136 4396.596036      -369.274587
+  456       commune    0.35 previous       23.071478 0.931539 5714.068921     -1404.780036
+  456       commune    0.70 proposed        8.812127 2.511874 4454.262725      -369.927366
+  456       commune    0.70 previous       23.492109 0.893585 5686.119690     -1441.509636
+  123 unconstrained    0.35 proposed       12.102123 2.767066 7505.361579      -280.642286
+  123      national    0.35 proposed       12.102123 2.767066 7505.361621      -280.642286
+  123    risk_class    0.35 proposed       25.000000 1.346536 4462.399949     -1321.246790
+  456 unconstrained    0.35 proposed       11.530361 3.038785 7538.815281      -252.766785
+  456      national    0.35 proposed       11.530361 3.038785 7538.815297      -252.766785
+  456    risk_class    0.35 proposed       25.000000 1.304320 3705.719286     -1408.590112
+123 20 first share divergence >1e-7 30 pp 13.077007562278201
+123 35 first share divergence >1e-7 32 pp 13.642368752739731
+123 70 first share divergence >1e-7 39 pp 14.203764771831379
+456 20 first share divergence >1e-7 31 pp 13.61709107882875
+456 35 first share divergence >1e-7 32 pp 14.314193721626589
+456 70 first share divergence >1e-7 42 pp 14.679982383863688
+[-2155.27290415 -1171.93443184  -950.20513289  -248.24842823
+  -186.09536202]
