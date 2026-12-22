@@ -1,0 +1,5 @@
+"id","type","first"
+"lagged_seed123.rds","cumulative",3
+"lagged_seed456.rds","cumulative",3
+"lagged_seed123.rds","period",1
+"lagged_seed456.rds","period",1
